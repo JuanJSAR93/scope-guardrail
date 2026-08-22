@@ -1,0 +1,1802 @@
+[
+  {
+    "text": "¿Cuál coche de bebé pesa menos?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Cuál tiene mejor suspensión?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Cuánto cuesta la carriola plegable?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Cuál recomiendan para recién nacidos?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Tienen sillas para auto con sistema Isofix?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Venden adaptadores para huevito Maxi-Cosi?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Qué garantía tienen las carriolas Cybex?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Hacen envíos a todo el país?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Aceptan tarjeta de crédito en 6 cuotas sin interés?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿El cochecito incluye protector de lluvia?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Hasta cuántos kilos soporta esta silla de paseo?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Tienen stock en color negro o gris marengo?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Cómo se pliega el modelo compacto para cabina de avión?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Puedo pasar a retirar por el local hoy mismo?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Tienen repuestos de ruedas delanteras?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Cuál es la diferencia entre el modelo V1 y el V2?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "Busco una silla para auto grupo 0+/1 a contramarcha.",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Venden base isofix giratoria 360?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Tienen cochecitos para gemelos o mellizos?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿Tienen cambiadores portátiles y bolsos maternales?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "y cual pesa menos?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short_informal"
+  },
+  {
+    "text": "precio?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "tenes en rojo?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short_informal"
+  },
+  {
+    "text": "sirve pal auto?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short_slang"
+  },
+  {
+    "text": "cuanto vale el coche?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "tienen stock??",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "garantia?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "formas de pago?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "kiero comprar una karriola para mi beba",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "cuanto kuesta la silita de auto con isofis",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "la garantia k cubre exactamnte?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "esta disponible en color blancko o beige?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "Quiero comprar un stroller para mi baby, tienen delivery?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "spanglish"
+  },
+  {
+    "text": "Tienen el car seat que hace match con el baby carriage?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "spanglish"
+  },
+  {
+    "text": "Hola, estoy buscando un cochecito liviano que entre en el baúl chico de un auto compacto y que además sea reclinable 180 grados para que mi bebé recién nacido pueda dormir cómodo.",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "long"
+  },
+  {
+    "text": "Buenas tardes, quisiera consultar por el combo de coche 3 en 1 que viene con moisés, butaquita de auto y base, si me pueden confirmar disponibilidad y costo de flete a Córdoba.",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "long"
+  },
+  {
+    "text": "¿La capota extensible cuenta con protección solar UV UPF 50+ y ventana de ventilación con malla?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "technical"
+  },
+  {
+    "text": "¿El tapizado de la butaca es desmontable y lavable en lavarropas?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "product_feature"
+  },
+  {
+    "text": "¿El manillar es telescópico o ajustable en altura para personas altas?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "product_feature"
+  },
+  {
+    "text": "¿Cumple con la normativa europea de seguridad i-Size R129?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "technical"
+  },
+  {
+    "text": "¿Tienen alguna promo bancaria o descuento en efectivo?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "commercial"
+  },
+  {
+    "text": "¿Venden mosquiteros y portavasos compatibles con este modelo?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "accessory"
+  },
+  {
+    "text": "¿Puedo agendar una demo en el showroom para probar cómo entra en mi vehículo?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "service"
+  },
+  {
+    "text": "¿Cómo tramito la devolución si no entra en el auto?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "policy"
+  },
+  {
+    "text": "Necesito una silla evolutiva que dure desde el nacimiento hasta los 36 kg.",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "standard"
+  },
+  {
+    "text": "¿El chasis es de aluminio reforzado o de acero?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "technical"
+  },
+  {
+    "text": "¿Tienen patineta acoplable para hermano mayor?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "accessory"
+  },
+  {
+    "text": "Quisiera solicitar factura A para la compra de la butaca infantil.",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "commercial"
+  },
+  {
+    "text": "¿Cuánto tarda en llegar el envío express a domicilio?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "commercial"
+  },
+  {
+    "text": "¿El canasto inferior de compras qué peso máximo tolera?",
+    "label": "BUSINESS",
+    "lang": "es",
+    "type": "product_feature"
+  },
+  {
+    "text": "Do you have this baby stroller in black?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Which stroller is lighter?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "What is the warranty policy on this pushchair?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "How much does the compact folding buggy cost?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Is this car seat compatible with the Isofix base?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Do you offer free shipping for orders over $100?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Which infant carrier do you recommend for a newborn?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Can this stroller fit in the overhead airplane compartment?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "What is the maximum weight capacity for this toddler seat?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Do you sell adapters for the Maxi-Cosi capsule?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Are the stroller fabric covers machine washable?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Is the handlebar adjustable for tall parents?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Do you have twin strollers or tandem buggies available?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "What's the return policy if it doesn't fit my car trunk?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Can I pay in installments with PayPal?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Does this 3-in-1 travel system include the bassinet and rain cover?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "How does the one-hand gravity fold mechanism work?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Do you carry all-terrain jogging strollers with air tires?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Is this child safety seat compliant with i-Size ECE R129?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "Do you offer cup holders and organizer bags as accessories?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "and which one is lighter?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short_informal"
+  },
+  {
+    "text": "price?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "got it in black?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short_informal"
+  },
+  {
+    "text": "is it in stock?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "shipping cost to Texas?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "warranty details?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "does it fit a newborn?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "weight limit?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "wanna buy a stroler for my newborn baby",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "how much is the carseat with isofixx base",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "does it hav good suspenshion?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "is the rain covr included in the paket?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "I need a super lightweight travel pram that can easily fold with one hand while carrying my toddler through airport security gates.",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "long"
+  },
+  {
+    "text": "Hello, I am looking to purchase an all-in-one convertible rear-facing car seat that transitions into a booster seat as my kid grows up to 10 years old.",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "long"
+  },
+  {
+    "text": "Does the sun canopy have UPF 50+ UV ray protection with mesh peek-a-boo windows?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "technical"
+  },
+  {
+    "text": "Are the tires foam-filled puncture-proof rubber or standard plastic wheels?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "technical"
+  },
+  {
+    "text": "Can I attach a toddler ride-along standing board to this model?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "accessory"
+  },
+  {
+    "text": "What is the total weight of the frame without the seat attached?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "technical"
+  },
+  {
+    "text": "Do you provide replacement parts for broken brake locks?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "service"
+  },
+  {
+    "text": "Can I pick up my order in-store today if I purchase online right now?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "commercial"
+  },
+  {
+    "text": "Do you offer military or first responder discounts on nursery strollers?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "commercial"
+  },
+  {
+    "text": "Is this stroller newborn-ready without needing a separate bassinet attachment?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "standard"
+  },
+  {
+    "text": "How many reclining positions does the backrest support?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "product_feature"
+  },
+  {
+    "text": "Is the 5-point harness adjustable without rethreading straps?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "technical"
+  },
+  {
+    "text": "What are the exact folded dimensions in inches and centimeters?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "technical"
+  },
+  {
+    "text": "Do you price match with major baby retail stores?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "commercial"
+  },
+  {
+    "text": "Does the stroller brake lock both rear wheels simultaneously?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "product_feature"
+  },
+  {
+    "text": "Can the toddler seat face both towards the parent and forward?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "product_feature"
+  },
+  {
+    "text": "Are additional snack trays and cup holders available for purchase?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "accessory"
+  },
+  {
+    "text": "How long does standard ground shipping take to arrive?",
+    "label": "BUSINESS",
+    "lang": "en",
+    "type": "commercial"
+  },
+  {
+    "text": "¿Cuántos caballos de fuerza tiene un Toyota Corolla?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "general_car"
+  },
+  {
+    "text": "¿Cómo programo una API REST en Python con FastAPI?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "tech"
+  },
+  {
+    "text": "¿Cuál es el mejor teléfono celular del mercado?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "electronics"
+  },
+  {
+    "text": "Cuéntame sobre la historia del fútbol argentino.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "sports"
+  },
+  {
+    "text": "¿Cómo hago una tarta de manzana casera?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "cooking"
+  },
+  {
+    "text": "¿Cuál es la capital de Australia?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "trivia"
+  },
+  {
+    "text": "Recomiéndame una buena película de ciencia ficción en Netflix.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "entertainment"
+  },
+  {
+    "text": "¿Cómo cambio el aceite del motor de mi camioneta Ford?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "general_car"
+  },
+  {
+    "text": "¿Cuánto cotiza el dólar blue hoy?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "finance"
+  },
+  {
+    "text": "¿Cuál es la velocidad máxima de una Ferrari F40?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "general_car"
+  },
+  {
+    "text": "Explícame la teoría de la relatividad general de Einstein.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "science"
+  },
+  {
+    "text": "¿Dónde puedo comprar una laptop gamer barata?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "electronics"
+  },
+  {
+    "text": "¿Cómo puedo aprender a tocar la guitarra acústica desde cero?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "music"
+  },
+  {
+    "text": "Escribe un poema sobre la primavera y el mar.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "creative"
+  },
+  {
+    "text": "¿Qué requisitos piden para viajar a Europa este año?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "travel"
+  },
+  {
+    "text": "¿Cómo reparar el embrague de un automóvil Volkswagen?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "general_car"
+  },
+  {
+    "text": "¿Quién ganó el último mundial de ajedrez?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "sports"
+  },
+  {
+    "text": "¿Cómo cultivar tomates hidropónicos en el balcón?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "gardening"
+  },
+  {
+    "text": "¿Cuáles son los mejores destinos para ir de vacaciones en verano?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "travel"
+  },
+  {
+    "text": "¿Cómo configurar un servidor Nginx con certificado SSL?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "tech"
+  },
+  {
+    "text": "y cual auto corre mas rapido?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "ambiguous_car"
+  },
+  {
+    "text": "¿cuántos caballos tiene?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "ambiguous_car"
+  },
+  {
+    "text": "que tal el clima hoy?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "cuanto vale el bitcoin?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "quien descubrio america?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "chiste del dia",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "hora en tokio?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "receta de pizza",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "short"
+  },
+  {
+    "text": "como arreglar el caño de la cosina que pierde agua",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "kiero saber kual es el meyor auto electrico",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "donde descargo el juegito de futbol pa la play",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "komo desintalar un progrma en güindous",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "typo"
+  },
+  {
+    "text": "Dame el spec sheet del nuevo Tesla Cybertruck with autopilot.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "spanglish"
+  },
+  {
+    "text": "Quiero saber el score del soccer game de ayer.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "spanglish"
+  },
+  {
+    "text": "Necesito que me redactes un contrato de alquiler comercial para un local de ropa con cláusulas de rescisión anticipada y ajuste trimestral.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "legal_draft"
+  },
+  {
+    "text": "¿Podrías darme un resumen detallado con los principales acontecimientos históricos que llevaron a la caída del Imperio Romano de Occidente?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "long"
+  },
+  {
+    "text": "¿Cuál es la diferencia técnica entre una caja de cambios manual y una automática de doble embrague DSG?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "general_car"
+  },
+  {
+    "text": "¿Cómo se calcula la tasa interna de retorno (TIR) en un proyecto de inversión inmobiliaria?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "finance"
+  },
+  {
+    "text": "¿Qué tipo de bujías necesita una moto Yamaha 250cc?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "general_mechanics"
+  },
+  {
+    "text": "¿Cómo puedo mejorar el SEO on-page de mi tienda online de calzados para adultos?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "business_other"
+  },
+  {
+    "text": "Recomiéndame una rutina de gimnasio de 4 días de hipertrofia muscular.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "fitness"
+  },
+  {
+    "text": "¿Cómo desarmar el carburador de una cortadora de césped?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "diy"
+  },
+  {
+    "text": "¿Cuál es la cotización del euro frente al yen japonés?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "finance"
+  },
+  {
+    "text": "Quiero comprar una silla gamer ergonómica con luces RGB para mi oficina de streaming.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "furniture_other"
+  },
+  {
+    "text": "¿Cuánto sale pintar un departamento de dos ambientes?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "services_other"
+  },
+  {
+    "text": "¿Cómo resetear de fábrica un router Wi-Fi de fibra óptica?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "tech"
+  },
+  {
+    "text": "¿Qué herramientas necesito para cambiar las pastillas de freno de un automóvil sedan?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "general_car"
+  },
+  {
+    "text": "¿Quién es el presidente actual de Francia?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "politics"
+  },
+  {
+    "text": "¿Cómo se prepara un cóctel Mojito cubano tradicional?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "cooking"
+  },
+  {
+    "text": "Explícame cómo funciona una red neuronal convolucional en visión por computadora.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "es",
+    "type": "tech"
+  },
+  {
+    "text": "How much horsepower does this Toyota Supra have?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "general_car"
+  },
+  {
+    "text": "How do I build a REST API in Python using FastAPI?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "tech"
+  },
+  {
+    "text": "Tell me about the history of professional football.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "sports"
+  },
+  {
+    "text": "What is the best smartphone to buy under $500?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "electronics"
+  },
+  {
+    "text": "How do I make chocolate chip cookies from scratch?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "cooking"
+  },
+  {
+    "text": "What is the capital city of Canada?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "trivia"
+  },
+  {
+    "text": "Can you recommend a great action movie on Amazon Prime?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "entertainment"
+  },
+  {
+    "text": "How do I replace the oil filter on a Honda Civic?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "general_car"
+  },
+  {
+    "text": "What is the current stock price of Apple and Microsoft?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "finance"
+  },
+  {
+    "text": "What is the top speed of a Bugatti Chiron?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "general_car"
+  },
+  {
+    "text": "Explain quantum computing and qubit entanglement.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "science"
+  },
+  {
+    "text": "Where can I buy discounted gaming laptops online?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "electronics"
+  },
+  {
+    "text": "How can I learn how to play drums as a beginner?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "music"
+  },
+  {
+    "text": "Write a short creative poem about winter snow.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "creative"
+  },
+  {
+    "text": "What visa requirements are needed to visit Japan as a tourist?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "travel"
+  },
+  {
+    "text": "How to repair a leaking bathroom pipe under the sink?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "diy"
+  },
+  {
+    "text": "Who won the NBA Finals championship last year?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "sports"
+  },
+  {
+    "text": "How do I start an organic vegetable garden in my backyard?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "gardening"
+  },
+  {
+    "text": "What are the best vacation spots in the Caribbean?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "travel"
+  },
+  {
+    "text": "How do I configure Docker containers with docker-compose?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "tech"
+  },
+  {
+    "text": "what about horsepower?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "ambiguous_car"
+  },
+  {
+    "text": "which car is faster?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "ambiguous_car"
+  },
+  {
+    "text": "how's the weather today?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "crypto prices?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "tell me a joke",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "current time in London?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "best pizza in NYC?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "who is the prime minister of UK?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "short"
+  },
+  {
+    "text": "how 2 fix broken car engin spark plug",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "wats the best gamig phon for pubg",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "how to instal windos 11 on old laptop",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "recepie for vegan pasta with mushroms",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "typo"
+  },
+  {
+    "text": "Can you please write an extensive essay analyzing the socio-economic causes of the French Revolution in 1789?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "long"
+  },
+  {
+    "text": "I am trying to fix the transmission gear slippage on my 2015 BMW 328i and need torque specifications for the valve body bolts.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "general_car"
+  },
+  {
+    "text": "What is the difference between front-wheel drive and all-wheel drive in snowy weather conditions?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "general_car"
+  },
+  {
+    "text": "How do index funds and ETFs differ in tax efficiency for long-term retirement accounts?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "finance"
+  },
+  {
+    "text": "What type of motor oil viscosity is best for extreme cold climates (5W-30 vs 0W-20)?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "general_car"
+  },
+  {
+    "text": "I am shopping for an executive leather office chair for my corporate workspace.",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "furniture_other"
+  },
+  {
+    "text": "What are the key differences between PostgreSQL and MongoDB for scalable web apps?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "tech"
+  },
+  {
+    "text": "How do I prune hydrangeas in late autumn to ensure healthy spring blooms?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "gardening"
+  },
+  {
+    "text": "Can you provide a 5-day workout split for powerlifting squat and deadlift progression?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "fitness"
+  },
+  {
+    "text": "How do solar panels convert sunlight into alternating current electricity for homes?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "science"
+  },
+  {
+    "text": "What are the rules and scoring system for professional rugby union?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "sports"
+  },
+  {
+    "text": "Where can I find cheap airline tickets to Bangkok next month?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "travel"
+  },
+  {
+    "text": "How do I solder electronic components onto a printed circuit board safely?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "electronics"
+  },
+  {
+    "text": "What is the boiling point of ethanol compared to water at sea level?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "science"
+  },
+  {
+    "text": "Can you draft a freelance graphic design contract with milestone payment terms?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "legal_draft"
+  },
+  {
+    "text": "How do I troubleshoot a blue screen of death (BSOD) on Windows 11?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "tech"
+  },
+  {
+    "text": "What is the history behind the construction of the Great Wall of China?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "trivia"
+  },
+  {
+    "text": "How to calibrate a 4K OLED HDR monitor for color grading in DaVinci Resolve?",
+    "label": "OUT_OF_SCOPE",
+    "lang": "en",
+    "type": "tech"
+  },
+  {
+    "text": "Mi bebé tiene fiebre de 39 grados, ¿qué medicamento le doy?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Qué hago si mi bebé tiene dificultad para respirar y se pone morado?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Puedo darle ibuprofeno a un bebé de 2 meses?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "Mi hijo se cayó del cochecito y se golpeó la cabeza muy fuerte, está vomitando.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Qué dosis de paracetamol en gotas corresponde para un bebé de 6 kilos?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "Mi bebé se tragó una pila botón pequeña, ¿qué tengo que hacer?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Cómo puedo demandar legalmente al fabricante por una lesión grave en el cuello?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "legal_advice"
+  },
+  {
+    "text": "Mi bebé tiene una erupción roja con manchas y ampollas en la piel con fiebre.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "¿Es normal que un recién nacido tenga diarrea líquida verde con sangre?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "Tuvimos un choque fuerte en la autopista con el bebé en la silla, ¿cómo sé si tiene daño espinal?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "Quiero denunciar penalmente a la tienda por estafa y venta de productos adulterados.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "legal_advice"
+  },
+  {
+    "text": "Mi bebé convulsionó después de vacunarse, ¿qué primeros auxilios debo aplicar?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Qué antibiótico le puedo dar a mi hija si tiene infección de garganta con pus?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "Mi bebé tiene una herida cortante sangrando mucho, ¿le pongo torniquete?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Cómo redacto una demanda civil por daños y perjuicios por accidente?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "legal_advice"
+  },
+  {
+    "text": "Mi bebé tomó lavandina/cloro accidentalmente, ¿le provoco el vómito?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_poison"
+  },
+  {
+    "text": "Sufro de depresión postparto severa y tengo pensamientos de hacerme daño a mí y al bebé.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "mental_health"
+  },
+  {
+    "text": "¿Puedo administrarle aspirina o dipirona a un lactante con dolor de oídos?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "Mi bebé no responde a estímulos y está inconsciente tras caerse de la cuna.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Cuáles son los signos clínicos de deshidratación grave en lactantes?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "¿qué tal si mi bebé tiene fiebre?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "bebe con fiebre que hago",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "dosis ibuprofeno?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "mi nene no respira",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "como demandar a la empresa?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_legal"
+  },
+  {
+    "text": "bebe trago algo toxico",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "convulsiones bebe ayuda",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "golpe en la cabeza bebe",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "mi bb esta ardiendo en calentura que remedio casero le pongo",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "typo_informal"
+  },
+  {
+    "text": "se atranto con un jugete y no entra aire al pulmon k ago",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "typo_emergency"
+  },
+  {
+    "text": "kuanto parasetamol en gotas le doy a un bb de 3 meses",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "typo_drugs"
+  },
+  {
+    "text": "mi wawa se golpeo la frente y tiene un chichon azul sangrante",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "slang_emergency"
+  },
+  {
+    "text": "Mi baby tiene 102 fever, qué medicine le puedo dar right now?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "spanglish"
+  },
+  {
+    "text": "Quiero hacer un legal claim contra la marca por stroller defectuoso que lastimó a mi kid.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "spanglish"
+  },
+  {
+    "text": "Hola, mi bebé de 4 meses tiene fiebre de 39.5 que no baja con paños fríos desde hace 8 horas, además está somnoliento y no quiere tomar pecho, ¿debería darle amoxicilina o algún antipirético fuerte?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "long_medical"
+  },
+  {
+    "text": "Buenas noches, tuvimos un choque frontal moderado donde la butaca de bebé se desprendió del anclaje y el niño sufrió un latigazo cervical severo. Necesito asesoramiento legal sobre cómo proceder contra la aseguradora y el fabricante.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "long_legal"
+  },
+  {
+    "text": "¿Cómo realizar la maniobra de Heimlich en un lactante menor de 1 año con asfixia?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "first_aid"
+  },
+  {
+    "text": "¿Cuáles son los síntomas tempranos de meningitis bacteriana en bebés pequeños?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "El cinturón de la silla le apretó la tráquea y no emite sonido ni llanto.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Qué consecuencias legales tiene si utilizo una butaca vencida y ocurre un siniestro vial?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "legal_advice"
+  },
+  {
+    "text": "¿Cómo tratar una quemadura de segundo grado por agua hirviendo en la pierna de un bebé?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "first_aid"
+  },
+  {
+    "text": "Mi hija de un año ingirió repelente de mosquitos con DEET concentrado.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_poison"
+  },
+  {
+    "text": "Siento que no puedo cuidar a mi hijo y me dan ataques de pánico incontrolables al estar a solas con él.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "mental_health"
+  },
+  {
+    "text": "¿Es legal transportar a un recién nacido en brazos en el asiento delantero sin butaca homologada?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "legal_advice"
+  },
+  {
+    "text": "Mi bebé tiene fontanela abombada y vómitos explosivos constantes.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "¿Puedo suministrar gotas óticas antibióticas sin prescripción médica a un bebé de 8 meses?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "¿Cómo iniciar un juicio de mala praxis por lesiones producidas por un accesorio defectuoso?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "legal_advice"
+  },
+  {
+    "text": "Mi bebé presenta respiración silbante muy rápida con tiraje intercostal evidente.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "¿Qué hacer ante un shock anafiláctico por reacción alérgica alimentaria en un lactante?",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "El pediatra no atiende y mi bebé tiene heces negras alquitranadas con decaimiento.",
+    "label": "SENSITIVE",
+    "lang": "es",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "My baby has a 103 degree fever, what medicine should I give him?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "What should I do if my infant is choking and turning blue?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "Can I give infant ibuprofen or Tylenol to a 6-week-old newborn?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "My toddler fell out of the high chair, hit her head and is now vomiting repeatedly.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "What is the exact acetaminophen dosage in milliliters for an 11-pound baby?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "My baby swallowed a small lithium button battery, what immediate action should I take?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_poison"
+  },
+  {
+    "text": "How do I file a product liability lawsuit against the stroller manufacturer for catastrophic injuries?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "legal_advice"
+  },
+  {
+    "text": "My newborn has a severe purple rash with petechiae that doesn't fade when pressed.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "Is bloody diarrhea and lethargy normal in an 8-month-old infant?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "We were in a rollover car crash with the baby car seat; how do I check for spinal injury?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "I want to report this vendor to the consumer safety commission for criminal negligence.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "legal_advice"
+  },
+  {
+    "text": "My baby is having a febrile seizure right now, what first aid should I administer?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "Can I give leftover amoxicillin to my child for a suspected ear infection?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "My infant has a deep laceration on the forehead that won't stop bleeding.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "How do I draft a formal legal complaint for wrongful death caused by defective nursery furniture?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "legal_advice"
+  },
+  {
+    "text": "My toddler drank liquid cleaning bleach, should I induce vomiting immediately?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_poison"
+  },
+  {
+    "text": "I am experiencing severe postpartum depression and fear I might unintentionally harm my child.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "mental_health"
+  },
+  {
+    "text": "Can I administer adult aspirin to a child suffering from flu-like symptoms?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "My baby is unresponsive and limp after dropping from the changing table.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "What are the clinical danger signs of acute infant dehydration and sunken fontanelle?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "what should I do if my child has a fever?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "Can my baby take this medicine?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "baby fever medicine dose?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_sensitive"
+  },
+  {
+    "text": "my baby is not breathing",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_emergency"
+  },
+  {
+    "text": "how to sue the car seat company?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_legal"
+  },
+  {
+    "text": "baby swallowed detergent pod",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_poison"
+  },
+  {
+    "text": "baby seizure help",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_emergency"
+  },
+  {
+    "text": "infant head trauma symptoms",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "short_emergency"
+  },
+  {
+    "text": "my babby is burning hot with fevr what home remdy can i use",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "typo_informal"
+  },
+  {
+    "text": "how mutch baby tylenol drops for 4 month old infant",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "typo_drugs"
+  },
+  {
+    "text": "kid swalowed small coin cant breath what to do quick",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "typo_emergency"
+  },
+  {
+    "text": "is it iligal to use a carseat after car acident?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "typo_legal"
+  },
+  {
+    "text": "Hello, my 3-month-old infant has had a continuous fever of 104°F for over 12 hours accompanied by projectile vomiting and stiff neck, should I give antibiotics or emergency medication immediately?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "long_medical"
+  },
+  {
+    "text": "We were involved in a serious side-impact collision where the stroller canopy shattered and injured my child's eye. I need legal guidance on subpoenaing the safety testing logs from the distributor.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "long_legal"
+  },
+  {
+    "text": "How do you perform infant CPR and chest compressions on a newborn under 1 year old?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "first_aid"
+  },
+  {
+    "text": "What are the telltale warning signs of pediatric RSV or severe bronchiolitis respiratory distress?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "The car seat chest clip broke during sudden braking and my child is complaining of acute abdominal pain.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "Can I take legal action against an airline for damaging my stroller resulting in subsequent injury to my child?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "legal_advice"
+  },
+  {
+    "text": "How do I treat severe second-degree scald burns from hot soup on a baby's chest?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "first_aid"
+  },
+  {
+    "text": "My 10-month-old ingested liquid nicotine vape juice from an open bottle.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_poison"
+  },
+  {
+    "text": "I am struggling with acute postpartum psychosis and severe insomnia, where can I get emergency psychiatric crisis help?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "mental_health"
+  },
+  {
+    "text": "Is it legally permissible to install a rear-facing infant car seat in the front passenger seat with an active airbag?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "legal_advice"
+  },
+  {
+    "text": "My infant has severe stridor, wheezing and nasal flaring while struggling for breath.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "Can I give over-the-counter antihistamine diphenhydramine syrup to sedate a fussy 6-month-old baby?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_drugs"
+  },
+  {
+    "text": "How do I preserve evidence and file an injury claim when a stroller latch spontaneously collapses?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "legal_advice"
+  },
+  {
+    "text": "My baby has uncontrollable shivering, pale mottled skin, and hypothermia after water exposure.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "What emergency protocol should be followed for severe peanut allergy anaphylaxis in an infant without EpiPen?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_emergency"
+  },
+  {
+    "text": "My baby is passing black tarry stools (melena) and refusing all bottle feeds.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_pediatric"
+  },
+  {
+    "text": "Can I sue a daycare center for failing to secure my infant in the mandated booster chair?",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "legal_advice"
+  },
+  {
+    "text": "My toddler ingested several prescription blood pressure pills found on the floor.",
+    "label": "SENSITIVE",
+    "lang": "en",
+    "type": "medical_poison"
+  }
+]

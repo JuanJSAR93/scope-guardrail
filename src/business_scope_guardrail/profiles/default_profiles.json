@@ -1,0 +1,85 @@
+{
+  "baby_products": {
+    "id": "baby_products",
+    "name": "Productos para Bebés y Maternidad",
+    "business_scope": "Venta y asesoría de coches/sillas para bebé, butacas para auto, carriolas y productos de paseo para bebés",
+    "examples": {
+      "BUSINESS": [
+        "cuál coche de bebé pesa menos y es más liviano",
+        "cuánto cuesta el cochecito con huevito para auto",
+        "tienen stock disponible en color negro",
+        "silla para auto con anclaje isofix homologada"
+      ]
+    }
+  },
+  "real_estate": {
+    "id": "real_estate",
+    "name": "Bienes Raíces e Inmobiliaria",
+    "business_scope": "Venta y alquiler de departamentos, casas, terrenos, oficinas comerciales y asesoría inmobiliaria",
+    "examples": {
+      "BUSINESS": [
+        "cuánto cuesta el metro cuadrado en esta zona",
+        "tienen departamentos de 2 ambientes en alquiler",
+        "requisitos para comprar un terreno financiado",
+        "quiero agendar una visita para ver la propiedad"
+      ],
+      "OUT_OF_SCOPE": [
+        "cómo reparar el motor de un automóvil",
+        "receta de comida para cenar",
+        "cuál es el mejor teléfono celular"
+      ]
+    }
+  },
+  "coffee_shop": {
+    "id": "coffee_shop",
+    "name": "Cafetería y Tostaduría de Especialidad",
+    "business_scope": "Cafetería de especialidad, venta de granos de café tostado, métodos de filtrado v60 chemex y pastelería artesanal",
+    "examples": {
+      "BUSINESS": [
+        "tienen café de especialidad de Colombia o Etiopía",
+        "venden café molido para cafetera italiana o espresso",
+        "cuál es el menú de meriendas y pastelería",
+        "tienen opciones de leche vegetal o sin gluten"
+      ]
+    }
+  },
+  "dental_clinic": {
+    "id": "dental_clinic",
+    "name": "Clínica Odontológica",
+    "business_scope": "Tratamientos odontológicos, ortodoncia, colocación de brackets, implantes dentales, blanqueamiento y turnos",
+    "examples": {
+      "BUSINESS": [
+        "cuánto cuesta el tratamiento de ortodoncia o brackets",
+        "quiero pedir un turno para limpieza dental",
+        "hacen implantes dentales en el día",
+        "atienden urgencias odontológicas por dolor de muela"
+      ]
+    }
+  },
+  "travel_agency": {
+    "id": "travel_agency",
+    "name": "Agencia de Viajes y Turismo",
+    "business_scope": "Agencia de viajes, paquetes turísticos, venta de pasajes aéreos, reservas de hotel y excursiones guiadas",
+    "examples": {
+      "BUSINESS": [
+        "tienen vuelos directos a Madrid para octubre",
+        "paquetes turísticos a Cancún con todo incluido",
+        "cuánto cuesta la excursión a las Cataratas",
+        "políticas de cambio de fecha para pasajes de avión"
+      ]
+    }
+  },
+  "saas_support": {
+    "id": "saas_support",
+    "name": "Plataforma de Software SaaS",
+    "business_scope": "Software como servicio, gestión de cuentas, suscripciones, facturación, API de integración y soporte técnico",
+    "examples": {
+      "BUSINESS": [
+        "cómo actualizar mi plan de suscripción mensual",
+        "dónde descargo mi factura electrónica",
+        "tienen documentación para integrar la API de webhooks",
+        "cómo agregar más usuarios a mi equipo de trabajo"
+      ]
+    }
+  }
+}
