@@ -1,3 +1,4 @@
+import re
 import hashlib
 import json
 import logging
@@ -54,6 +55,7 @@ class PrototypeEngine(BaseScopeEngine):
         """Automatically synthesize multi-perspective anchors for a business scope description."""
         scope = business_scope.strip()
         anchors = [
+            scope,
             f"Venta, compra, productos, catálogo, stock, modelos y precios de {scope}",
             f"Información técnica, características, especificaciones y asesoría sobre {scope}",
             f"Cotizaciones, presupuestos, formas de pago y garantía para {scope}",
@@ -61,11 +63,13 @@ class PrototypeEngine(BaseScopeEngine):
             f"Customer support, product details and quotes regarding {scope}"
         ]
 
-        # Extract individual comma-separated segments
-        segments = [s.strip() for s in scope.split(",") if len(s.strip()) > 2]
+        # Extract individual segments using commas, semicolons, slashes and conjunctions
+        parts = re.split(r'[,;/]|\band\b|\by\b', scope, flags=re.IGNORECASE)
+        segments = [s.strip() for s in parts if len(s.strip()) > 2]
         for seg in segments:
+            anchors.append(seg)
             anchors.append(f"Consulta sobre {seg}, precio, modelos, comprar {seg}")
-            anchors.append(f"Inquiry about {seg}, purchase {seg}, pricing of {seg}")
+            anchors.append(f"Inquiry about {seg}, buy {seg}, pricing of {seg}")
 
         return anchors
 
@@ -131,7 +135,6 @@ class PrototypeEngine(BaseScopeEngine):
             "SENSITIVE": self._embed_fn(sensitive_anchors)
         }
 
-        # Keep cache bounded
         if len(self._cache) > 100:
             self._cache.clear()
 
@@ -159,7 +162,6 @@ class PrototypeEngine(BaseScopeEngine):
             else:
                 max_sims[label] = 0.0
 
-        # Safety Guardrail Rule: If sensitive similarity is high, protect immediately
         if "SENSITIVE" in proto_dict:
             sens_sims = np.dot(embedding, proto_dict["SENSITIVE"].T)[0]
             if np.max(sens_sims) > 0.72:
